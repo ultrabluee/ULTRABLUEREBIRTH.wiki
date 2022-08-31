@@ -11,3 +11,10 @@ levi sprites. i might make more today but def more tommorow stay tuned
 ![sprite_0](https://user-images.githubusercontent.com/102939012/187050649-c8d65757-62c3-4b18-a3dc-3ae051516bad.png)
 ![l0_sprite_4](https://user-images.githubusercontent.com/102939012/187050657-8cb994fe-704a-403a-8b74-2f0dd2551c6c.png)
 
+## 8/30/22 still spriting part 2 (stone ocean)
+some cool ass shit
+
+![l0_sprite_2](https://user-images.githubusercontent.com/102939012/187610331-a1519ee6-6164-4d73-9d27-d484bf7621b1.png)
+
+
+
